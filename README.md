@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/adityamaurya395/leedcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/adityamaurya395/leedcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/adityamaurya395/leedcode/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/adityamaurya395/leedcode/tree/master/0074-search-a-2d-matrix) |
 | [0119-pascals-triangle-ii](https://github.com/adityamaurya395/leedcode/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/adityamaurya395/leedcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adityamaurya395/leedcode/tree/master/0217-contains-duplicate) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/adityamaurya395/leedcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/adityamaurya395/leedcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/adityamaurya395/leedcode/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/adityamaurya395/leedcode/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/adityamaurya395/leedcode/tree/master/0268-missing-number) |
 ## Backtracking
 |  |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/adityamaurya395/leedcode/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/adityamaurya395/leedcode/tree/master/0074-search-a-2d-matrix) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/adityamaurya395/leedcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Two Pointers
 |  |
