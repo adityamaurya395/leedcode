@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/adityamaurya395/leedcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/adityamaurya395/leedcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/adityamaurya395/leedcode/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/adityamaurya395/leedcode/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/adityamaurya395/leedcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/adityamaurya395/leedcode/tree/master/0242-valid-anagram) |
 ## Array
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityamaurya395/leedcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/adityamaurya395/leedcode/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/adityamaurya395/leedcode/tree/master/0071-simplify-path) |
 ## Bracket Sequences
 |  |
 | ------- |
