@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/adityamaurya395/leedcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/adityamaurya395/leedcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/adityamaurya395/leedcode/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/adityamaurya395/leedcode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/adityamaurya395/leedcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/adityamaurya395/leedcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/adityamaurya395/leedcode/tree/master/0054-spiral-matrix) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/adityamaurya395/leedcode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/adityamaurya395/leedcode/tree/master/0045-jump-game-ii) |
 ## Trie
 |  |
 | ------- |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/adityamaurya395/leedcode/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/adityamaurya395/leedcode/tree/master/0045-jump-game-ii) |
 | [0119-pascals-triangle-ii](https://github.com/adityamaurya395/leedcode/tree/master/0119-pascals-triangle-ii) |
 ## String Matching
 |  |
